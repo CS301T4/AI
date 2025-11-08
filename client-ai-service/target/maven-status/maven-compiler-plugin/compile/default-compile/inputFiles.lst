@@ -1,0 +1,8 @@
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/ClientAiApplication.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/dto/AiSuggestionResponse.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/controller/AiSuggestionController.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/dto/AiSuggestionRequest.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/dto/ClientInfoRequest.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/config/GeminiApiConfig.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/dto/GeminiApiRequest.java
+/mnt/c/Users/yuhan/AI/client-ai-service/src/main/java/com/example/clientai/service/AiSuggestionService.java

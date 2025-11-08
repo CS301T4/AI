@@ -1,0 +1,51 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /client-ai
+
+spring:
+  application:
+    name: client-ai-service
+  profiles:
+    active: dev
+
+---
+# Development profile
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+gemini:
+  api:
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    key: ${GEMINI_API_KEY:AIzaSyAwJ7OXvvAjqxhdNAUQo83C3YXz3SzL9J0} # Use env var in production
+    model: gemini-pro
+
+scrooge:
+  bank:
+    savings:
+      rate:
+        basic: 0.5
+        premium: 2.5
+        high-yield: 3.2
+
+logging:
+  level:
+    com.example.clientai: DEBUG
+
+---
+# Production profile  
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+gemini:
+  api:
+    key: ${GEMINI_API_KEY} # Must be set as environment variable
+
+logging:
+  level:
+    com.example.clientai: WARN
+    org.springframework: WARN
