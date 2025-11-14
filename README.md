@@ -1,4 +1,4 @@
-*Lambda-based AI Financial Report Maker*
+**Lambda-based AI Financial Report Maker**
 
 The Lambda function is designed to be invoked programmatically using the AWS SDK (boto3 in Python) via its ARN. The invoking script reads AWS credentials securely from environment variables, constructs a payload of client data, and sends it to the Lambda function. The function returns a detailed financial advisory response, which the script then prints.
 
@@ -44,3 +44,4 @@ Example output:
   ...
 }
 ```
+
